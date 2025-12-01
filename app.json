@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "25 Nights of Us",
+    "slug": "25-nights-of-us",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./client/public/images/app-icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./client/public/images/hero-bg.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F5F1E8"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTabletMode": true,
+      "bundleIdentifier": "com.nightsofus.app",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSLocalNetworkUsageDescription": "This app uses local network to connect to your device",
+        "NSBonjourServiceTypes": ["_http._tcp", "_ws._tcp"]
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./client/public/images/app-icon.png",
+        "backgroundColor": "#6B2C3E"
+      },
+      "package": "com.nightsofus.app",
+      "versionCode": 1,
+      "permissions": []
+    },
+    "web": {
+      "favicon": "./client/public/images/app-icon.png"
+    },
+    "description": "25 Nights of Us is a couples' advent experience designed to turn December into a slow-burn journey of connection, anticipation, and intimate energy. Each night reveals a guided moment—a scenario crafted to pull you closer, spark chemistry, and help you rediscover the thrill of wanting each other.",
+    "privacy": "private"
+  }
+}
